@@ -2,7 +2,7 @@
   "name": "OpenGlebsur Repo",
   "description": "A my projects repo",
   "url": "http://yourdomain.com",
-  "maintainer": "Your Name",
+  "maintainer": "OpenGlebsur Projects",
   "packages": [
     {
       "id": "1",
